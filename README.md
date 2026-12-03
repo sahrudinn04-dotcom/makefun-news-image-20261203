@@ -25,16 +25,24 @@ has been checked on the live article page itself — the date shown on the
 page, not the date in the URL, and a follow-up about an earlier event does
 not count. The build began at about 03:20 UTC on 3 December, when the day
 had barely started, so the stories below were checked and rejected as not
-3 December and the five panels are still to be verified later in the day,
-once 3 December's own news exists.
+3 December and the five panels were verified later in the day, once
+3 December's own news existed.
+
+Source URLs for the five verified stories:
+
+- Lead — Rajya Sabha delimitation vote: https://www.thehindubusinessline.com/news/parliament-clears-delimitation-bill-rajya-sabha-passes-legislative-package/article71772740.ece — page shows "Published on December 3, 2026".
+- Grid — Kyiv mall strike (AP): https://www.europesays.com/russia/97521/ — page shows "Published: 2026-12-03T13:17:05+00:00".
+- Grid — Hormuz tanker mine (ANI): https://news.webindia123.com/news/Articles/World/20261203/4527793.html — page shows "Published: December 3, 2026 2:41:31 PM IST". (Also Reuters: https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/ — its fetched text shows no date line, so the ANI copy is the dated source.) Note: the IRGC statement itself was issued on 3 December; the mines were struck on Tuesday night, 1 December.
+- Grid — Denmark–France nuclear deterrence (Reuters via SRN News): https://srnnews.com/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france/ — page shows "Thu, Dec 3, 2026".
+- Grid — Kim ends China visit (Aju Press): https://www.ajupress.com/view/20261203165333777 — page shows "Posted: December 3, 2026, 16:54".
 
 | Panel | Story | Source | First published |
 | --- | --- | --- | --- |
-| Lead | _to be verified_ | — | — |
-| Grid | _to be verified_ | — | — |
-| Grid | _to be verified_ | — | — |
-| Grid | _to be verified_ | — | — |
-| Grid | _to be verified_ | — | — |
+| Lead | India clears 850-seat parliament and women's quota | The Hindu BusinessLine | 3 December 2026 |
+| Grid | Russian strike hits Kyiv mall, killing four | Associated Press | 3 December 2026 |
+| Grid | Tanker explodes after hitting a sea mine | ANI / WebIndia123 | 3 December 2026 |
+| Grid | Denmark signs up to French nuclear shield | Reuters | 3 December 2026 |
+| Grid | Kim ends first state visit to China | Aju Press | 3 December 2026 |
 
 Stories checked and rejected as not 3 December 2026: Warren Buffett's
 death (announced 1 Dec); Kim Jong Un's arrival in Beijing (1 Dec) and
@@ -59,6 +67,13 @@ postponing her return (announced 1 Dec); Lebanon extraditing Bassam
 al-Hassan to France (2 Dec); India's Rajya Sabha debate on the
 delimitation bills running to 2 am (the vote itself falls on 3 Dec and is
 still to be checked once it happens).
+
+Stories checked and rejected on the evening of 3 December: Spotify
+Wrapped 2026 / Bad Bunny (event 2 Dec); Google Gemini 4 Live (announced
+2 Dec); Nepal declaring 3,915 August-flood missing dead, toll 5,366
+(announced Wed 2 Dec, confirmed to AFP Thu 3 Dec — the event is 2 Dec);
+World Chess Championship Game 8 (starts 15:00 CET / 21:00 WIB on 3 Dec —
+no result yet at build time).
 
 ## Links
 
