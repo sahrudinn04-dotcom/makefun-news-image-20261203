@@ -32,7 +32,7 @@ Source URLs for the five verified stories:
 
 - Lead — Rajya Sabha delimitation vote: https://www.thehindubusinessline.com/news/parliament-clears-delimitation-bill-rajya-sabha-passes-legislative-package/article71772740.ece — page shows "Published on December 3, 2026".
 - Grid — Kyiv mall strike (AP): https://www.europesays.com/russia/97521/ — page shows "Published: 2026-12-03T13:17:05+00:00".
-- Grid — Hormuz tanker mine (ANI): https://news.webindia123.com/news/Articles/World/20261203/4527793.html — page shows "Published: December 3, 2026 2:41:31 PM IST". (Also Reuters: https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/ — its fetched text shows no date line, so the ANI copy is the dated source.) Note: the IRGC statement itself was issued on 3 December; the mines were struck on Tuesday night, 1 December.
+- Grid — Eisenkot back on track (Reuters via TBS News): https://www.tbsnews.net/worldbiz/middle-east/israels-eisenkot-back-track-bid-oust-netanyahu-after-brief-coalition-snag — page shows "Published: 2026-12-03T18:35:00+06:00". (The Thursday-morning break by Bennett's six partners is the 3 Dec event; Wednesday night's snag is background.)
 - Grid — Denmark–France nuclear deterrence (Reuters via SRN News): https://srnnews.com/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france/ — page shows "Thu, Dec 3, 2026".
 - Grid — Kim ends China visit (Aju Press): https://www.ajupress.com/view/20261203165333777 — page shows "Posted: December 3, 2026, 16:54".
 
@@ -40,7 +40,7 @@ Source URLs for the five verified stories:
 | --- | --- | --- | --- |
 | Lead | India clears 850-seat parliament and women's quota | The Hindu BusinessLine | 3 December 2026 |
 | Grid | Russian strike hits Kyiv mall, killing four | Associated Press | 3 December 2026 |
-| Grid | Tanker explodes after hitting a sea mine | ANI / WebIndia123 | 3 December 2026 |
+| Grid | Eisenkot back on track to oust Netanyahu | Reuters | 3 December 2026 |
 | Grid | Denmark signs up to French nuclear shield | Reuters | 3 December 2026 |
 | Grid | Kim ends first state visit to China | Aju Press | 3 December 2026 |
 
@@ -73,7 +73,9 @@ Wrapped 2026 / Bad Bunny (event 2 Dec); Google Gemini 4 Live (announced
 2 Dec); Nepal declaring 3,915 August-flood missing dead, toll 5,366
 (announced Wed 2 Dec, confirmed to AFP Thu 3 Dec — the event is 2 Dec);
 World Chess Championship Game 8 (starts 15:00 CET / 21:00 WIB on 3 Dec —
-no result yet at build time).
+no result yet at build time); Tanker explodes after hitting a sea mine
+(article 3 Dec, but the incident happened Tuesday night 1 Dec — a
+follow-up about an earlier event, so it does not count as a 3 Dec story).
 
 ## Links
 
